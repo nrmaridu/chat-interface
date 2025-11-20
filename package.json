@@ -1,5 +1,5 @@
 {
-  "name": "chat-llm",
+  "name": "chat-interface",
   "private": true,
   "version": "0.0.0",
   "type": "module",
